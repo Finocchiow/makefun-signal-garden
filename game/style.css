@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,'Trebuchet MS',sans-serif;background:linear-gradient(160deg,#10281c,#1d4630 55%,#0d2016);color:#f4ecd8;min-height:100vh}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 22px 4px}
+h1{margin:0;font-size:34px;letter-spacing:.5px;color:#ffe9a8;text-shadow:0 2px 0 #0008}
+#subtitle{margin:2px 0 0;color:#cfe6c8;font-size:15px}
+#hud{display:flex;gap:10px;align-items:stretch}
+.stat{background:#ffffff14;border:1px solid #ffffff33;border-radius:12px;padding:6px 14px;text-align:center;min-width:86px}
+.stat span{display:block;font-size:24px;font-weight:700;color:#fff}
+.stat.big span{font-size:34px;color:#ffd34d}
+.stat small{color:#cfe6c8;font-size:11px;text-transform:uppercase;letter-spacing:1px}
+button{background:#ffd34d;color:#24300f;border:0;border-radius:12px;padding:0 16px;font-weight:700;font-size:15px;cursor:pointer}
+button:hover{background:#ffe07a}
+main{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:8px 22px}
+.panelWrap h2{margin:0 0 6px;font-size:13px;letter-spacing:3px;color:#ffe9a8;text-align:center}
+.panel{position:relative;border:4px solid #d8b25c;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px #0009;cursor:crosshair;background:#87b7c9}
+.panel svg{display:block;width:100%;height:auto}
+.ring{position:absolute;width:64px;height:64px;margin:-32px 0 0 -32px;border:5px solid #ffd34d;border-radius:50%;box-shadow:0 0 0 3px #b3392e,0 0 18px #ffd34d;pointer-events:none}
+.ring b{position:absolute;top:-14px;right:-14px;background:#b3392e;color:#fff;border-radius:50%;width:26px;height:26px;display:grid;place-items:center;font-size:15px}
+.ring.hintRing{border-color:#7ee2ff;box-shadow:0 0 0 3px #14607a,0 0 22px #7ee2ff;animation:pulse .5s infinite alternate}
+@keyframes pulse{from{transform:scale(.92)}to{transform:scale(1.08)}}
+.shake{animation:shake .3s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+#lens{position:absolute;width:74px;height:74px;margin:-37px 0 0 -37px;border:3px dashed #fff;border-radius:50%;pointer-events:none;box-shadow:0 0 0 2px #0006}
+footer{display:flex;justify-content:space-between;gap:18px;padding:6px 22px 14px;font-size:15px}
+#msg{color:#ffe9a8;font-weight:700}
+#foundList{color:#bfe8b2}
+.keys{color:#9fc7a8}
+@media(max-width:900px){main{grid-template-columns:1fr}header{flex-direction:column}}
