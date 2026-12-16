@@ -3,9 +3,10 @@ import { cpSync, mkdirSync, writeFileSync } from "node:fs";
 import { buildDossier } from "./vendor/makefun-game.ts";
 
 const out = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+const here = new URL(".", import.meta.url).pathname;
 mkdirSync(out, { recursive: true });
-cpSync("game", `${out}/game`, { recursive: true });
-cpSync("screenshots", `${out}/screenshots`, { recursive: true });
+cpSync(`${here}game`, `${out}/game`, { recursive: true });
+cpSync(`${here}screenshots`, `${out}/screenshots`, { recursive: true });
 const dossier = buildDossier(out, {
   text_max_bytes: 163840,
   screenshots: { max: 4, max_bytes: 262144 },
