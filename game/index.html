@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signal Garden — Spot 8 Changes Across 3 Twin Greenhouses</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>🌿 Signal Garden</h1>
+    <p id="subtitle">Spot 8 changes across 3 twin greenhouses · 75 seconds each</p>
+  </div>
+  <div id="hud">
+    <div class="stat"><span id="levelName">Dawn Herbs</span><small id="levelNo">Greenhouse 1 of 3</small></div>
+    <div class="stat big"><span id="remain">8</span><small>still hiding</small></div>
+    <div class="stat"><span id="timer">75</span><small>seconds</small></div>
+    <div class="stat"><span id="score">0</span><small>score</small></div>
+    <button id="hintBtn" type="button">Hint (3) · −10s</button>
+    <button id="nextBtn" type="button" hidden>Next greenhouse →</button>
+  </div>
+</header>
+<main>
+  <section class="panelWrap"><h2>LEFT BED</h2><div id="left" class="panel" aria-label="Left greenhouse picture"></div></section>
+  <section class="panelWrap"><h2>RIGHT BED</h2><div id="right" class="panel" aria-label="Right greenhouse picture"></div></section>
+</main>
+<footer>
+  <span id="msg">Click a difference in either picture. A wrong click costs 5 seconds.</span>
+  <span id="foundList"></span>
+  <span class="keys">Keyboard: arrows move the lens · Enter checks · H hint</span>
+</footer>
+<script src="src/scenes.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
